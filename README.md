@@ -21,16 +21,18 @@ without writing a `CustomPainter`.
 
 ## Installation
 
-The package is not on pub.dev yet. Add it from GitHub:
+Add the package to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  animated_metallic_border:
-    git:
-      url: https://github.com/Swayampatel405/animated_metallic_border.git
+  animated_metallic_border: ^0.1.0
 ```
 
-Then run `flutter pub get`.
+Then run:
+
+```sh
+flutter pub get
+```
 
 ## Basic usage
 
@@ -156,14 +158,9 @@ that something is premium or selected.
 
 ## Example app
 
-The [example](example) directory has a gallery of variants and a playground
-with live controls.
-
-```sh
-git clone https://github.com/Swayampatel405/animated_metallic_border.git
-cd animated_metallic_border/example
-flutter run
-```
+The package includes an example app with a gallery of variants and a playground
+with live controls. Its source is in `example/lib/main.dart`, also shown on the
+package's Example tab on pub.dev.
 
 ## Testing
 
@@ -181,4 +178,4 @@ The golden images were rendered on macOS.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See the `LICENSE` file included with the package.
