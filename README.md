@@ -151,7 +151,7 @@ that something is premium or selected.
 | Platform | Status |
 |---|---|
 | Android | Run on a physical device (Android 16, Impeller) |
-| iOS, macOS, web | Example builds; not yet run |
+| iOS, macOS, web |
 | Windows, Linux | Not tested |
 
 ## Example app
