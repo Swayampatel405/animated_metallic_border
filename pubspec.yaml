@@ -1,0 +1,25 @@
+name: animated_metallic_border
+description: >-
+  A liquid-metal animated border for any widget: flowing reflections, soft glow
+  and specular highlights, with gold, silver, bronze and custom palettes.
+version: 0.1.0
+repository: https://github.com/Swayampatel405/animated_metallic_border
+issue_tracker: https://github.com/Swayampatel405/animated_metallic_border/issues
+topics:
+  - animation
+  - border
+  - ui
+  - widget
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter

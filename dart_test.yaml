@@ -1,0 +1,4 @@
+tags:
+  golden:
+    # Reference images were rendered on macOS. Skip elsewhere with:
+    # flutter test --exclude-tags golden
